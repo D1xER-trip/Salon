@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Salon/static/css/main.f840bbe4.css",
+    "main.js": "/Salon/static/js/main.e27bcba5.js",
+    "index.html": "/Salon/index.html",
+    "main.f840bbe4.css.map": "/Salon/static/css/main.f840bbe4.css.map",
+    "main.e27bcba5.js.map": "/Salon/static/js/main.e27bcba5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f840bbe4.css",
+    "static/js/main.e27bcba5.js"
+  ]
+}
